@@ -15,9 +15,9 @@ def main():
 
     # Discover and run all tests in the tests directory
     loader = unittest.TestLoader()
-    suite = loader.discover(start_dir=os.path.dirname(os.path.abspath(__file__)),
+    suite = loader.discover(start_dir='.',
                             pattern='test_*.py',
-                            top_level_dir=project_root)
+                            top_level_dir=os.path.dirname(os.path.abspath(__file__)))
 
     runner = unittest.TextTestRunner(verbosity=2)
     result = runner.run(suite)
