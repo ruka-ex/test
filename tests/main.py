@@ -1,12 +1,4 @@
-import sys                                                                                                                                                                                                                                                 
-from gui import run_gui                                                                                                                                                                                                                                    
-                                                                                                                                                                                                                                                           
-if __name__ == "__main__":                                                                                                                                                                                                                                 
-    try:                                                                                                                                                                                                                                                   
-        run_gui()                                                                                                                                                                                                                                          
-    except Exception as e:                                                                                                                                                                                                                                 
-        print(f"程序运行出错: {e}")                                                                                                                                                                                                                        
-        sys.exit(1)"""
+"""
 Main entry point to run all tests in the tests directory.
 Usage: python tests/main.py
 """
